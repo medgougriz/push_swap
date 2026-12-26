@@ -77,8 +77,6 @@ The program prints `Error` on `stderr` for a non-integer argument, a value outsi
 
 ### Complexity and Big O
 
-### Complexity and Big O
-
 **Complexity** measures how the cost of an algorithm grows when the input gets bigger.
 
 In general, **time complexity** measures how an algorithm's execution time grows as the input size increases, while **space complexity** measures the memory it uses.
@@ -89,11 +87,11 @@ However, in `push_swap`, we measure and implement complexity strictly in terms o
 
 | Complexity | Growth | n = 100 | n = 500 | Strategy |
 |------------|--------|---------|---------|----------|
-| O(n log n) | slowest growth | about 664 | about 4,483 | complex |
-| O(n√n) | in between | 1,000 | about 11,180 | medium |
-| O(n²) | fastest growth | 10,000 | 250,000 | simple |
+| O(n log n) | slowest growth | about 1084 | about 6,784 | complex |
+| O(n√n) | in between | ~800 | about ~8,000 | medium |
+| O(n²) | fastest growth | ~1,400 | ~32,000 | simple |
 
-These values show the growth only (log in base 2). They are not real operation counts, because Big O hides constants.
+Except for the O(log n) algorithm, the benchmark results are not 100% accurate and should be considered estimates rather than exact operation counts.
 
 ### double
 
@@ -218,8 +216,8 @@ ARG="4 67 3 87 23"; ./push_swap $ARG | ./checker $ARG
 
 | Login | Contributions |
 |-------|---------------|
-| mgougriz | Doubly circular linked list and data structure initialization; `ft_dprintf` (adapted from `ft_printf` to write to a chosen file descriptor); disorder ; benchmark mode (`--bench`: disorder display, strategy name, and operation counts); utility functions (`ft_atoi`, `ft_split`, `ft_strlen`, `ft_strcmp`, `ft_strlcpy`); **bonus (`checker`):** `get_next_line` (reused to read from `stdin`) and stack/operation-list management (create, add, pop, clear) |
-| saoubell | Argument parsing and validation (numbers, duplicates, flags); strategy; stack operations (`sa` to `rrr`); small sorts (3 to 5 elements) and `ranking`; **bonus (`checker`):** `main`, input handling and validation (`ft_manage_input`, `ft_manage_digit`, `ft_manage_splits`, `ft_feed_stack`, `ft_isdigit`), silent stack operations (`pa` to `ss`), operation reading/dispatch, and sorted verification (`ft_cheak_is_sorted`) |
+| mgougriz | Doubly circular linked list and data structure initialization; `ft_dprintf` (adapted from `ft_printf` to write to a chosen file descriptor); disorder ; benchmark mode (`--bench`: disorder display, strategy name, and operation counts); utility functions (`ft_atoi`, `ft_split`, `ft_strlen`, `ft_strcmp`, `ft_strlcpy`); **bonus (`checker`):** `get_next_line` (reused to read from `stdin`) and stack/operation-list management (create, add, pop, clear) ; README.md|
+| saoubell | Argument parsing and validation (numbers, duplicates, flags); strategy; stack operations (`sa` to `rrr`); small sorts (3 to 5 elements) and `ranking`; **bonus (`checker`):** `main`, input handling and validation (`ft_manage_input`, `ft_manage_digit`, `ft_manage_splits`, `ft_feed_stack`, `ft_isdigit`), silent stack operations (`pa` to `ss`), operation reading/dispatch, and sorted verification (`ft_cheak_is_sorted`); Makefile |
 
 **Done together:** the `push_swap.h` and `push_swap_bonus.h` header files, and the simple (selection sort), medium (chunk-based), complex (radix sort) and adaptive strategies.
 
@@ -244,5 +242,5 @@ Both members understand and can explain every part of the code.
 ### Use of AI
 
 - **Understanding complexity & algorithms:** AI helped me understand algorithmic complexity and how the sorting algorithms work.
-- **Debugging & testing:** AI helped me debug issues and gave me test cases to verify the program.
+- **testing:** AI helped me test cases to verify the program runs well based on the required performence targets set by the subject.
 - **README:** AI helped me structure and write this README file.
