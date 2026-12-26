@@ -80,5 +80,5 @@ clean :
 	rm -f $(OBJ) $(BONUS_OBJ)
 fclean : clean
 	rm -f $(NAME) $(BONUS_NAME)
-re : fclean all
+re : fclean all bonus
 .PHONY : clean fclean re all bonus
