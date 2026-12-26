@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 16:36:45 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/23 16:49:06 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/26 21:30:01 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,11 +23,13 @@ char	*ft_strnewline(const char *s)
 	i = 0;
 	while (s[i] && s[i] != '\n')
 		i++;
+	if (s[i] == '\n')
+		i++;
 	p = malloc((i * sizeof(char)) + 1);
 	if (!p)
 		return (NULL);
 	j = 0;
-	while (j < i)
+	while (j <= i)
 	{
 		p[j] = s[j];
 		j++;
@@ -50,7 +52,7 @@ char	*ft_rest(char *s, int *err)
 		i++;
 	if (s[i])
 	{
-		p = malloc(((ft_strrlen(s) - i) * sizeof(char)) + 1);
+		p = malloc(((ft_strlen(s) - i) * sizeof(char)) + 1);
 		if (!p)
 			*err = 1;
 		else

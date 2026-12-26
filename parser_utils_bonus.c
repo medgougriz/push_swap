@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 20:15:44 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 22:51:42 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/26 21:22:46 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,27 +55,27 @@ void	apply_instructions(t_stacks *stacks)
 
 int	ft_add_operation(t_stacks *stacks, char *operation)
 {
-	if (!ft_strcmp(operation, "sa"))
+	if (!ft_strcmp(operation, "sa\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_sa));
-	else if (!ft_strcmp(operation, "sb"))
+	else if (!ft_strcmp(operation, "sb\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_sb));
-	else if (!ft_strcmp(operation, "ss"))
+	else if (!ft_strcmp(operation, "ss\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_ss));
-	else if (!ft_strcmp(operation, "pa"))
+	else if (!ft_strcmp(operation, "pa\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_pa));
-	else if (!ft_strcmp(operation, "pb"))
+	else if (!ft_strcmp(operation, "pb\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_pb));
-	else if (!ft_strcmp(operation, "ra"))
+	else if (!ft_strcmp(operation, "ra\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_ra));
-	else if (!ft_strcmp(operation, "rb"))
+	else if (!ft_strcmp(operation, "rb\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rb));
-	else if (!ft_strcmp(operation, "rr"))
+	else if (!ft_strcmp(operation, "rr\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rr));
-	else if (!ft_strcmp(operation, "rra"))
+	else if (!ft_strcmp(operation, "rra\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rra));
-	else if (!ft_strcmp(operation, "rrb"))
+	else if (!ft_strcmp(operation, "rrb\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rrb));
-	else if (!ft_strcmp(operation, "rrr"))
+	else if (!ft_strcmp(operation, "rrr\n"))
 		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rrr));
 	else
 		return (0);
