@@ -36,13 +36,16 @@ RCS = adaptive.c \
       rev_rotate.c \
       rotate.c \
       swap.c
-BONUS_RCS = ft_add_back.c ft_add_back_operation_b.c \
+BONUS_RCS = ft_add_back.c \
+		ft_add_back_operation_b.c \
         ft_add_front.c \
         ft_atoi.c \
-        ft_clear_stack.c ft_clear_operations_b.c\
+        ft_clear_stack.c \
+		ft_clear_operations_b.c \
         ft_clear_stacks_bonus.c \
         ft_create_node_bonus.c \
-        ft_create_stack.c ft_create_op_stack_b.c\
+        ft_create_stack.c \
+		ft_create_op_stack_b.c \
         ft_create_stacks_bonus.c \
         ft_pop_back.c \
         ft_pop_front_bonus.c \
@@ -56,7 +59,8 @@ BONUS_RCS = ft_add_back.c ft_add_back_operation_b.c \
         push_bonus.c \
         rev_rotate_bonus.c \
         rotate_bonus.c \
-        swap_bonus.c ft_strlen.c 
+        swap_bonus.c \
+		ft_strlen.c 
 
 OBJ = $(RCS:.c=.o)
 BONUS_OBJ = $(BONUS_RCS:.c=.o)
