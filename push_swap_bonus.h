@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap_bonus.h                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 12:33:37 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 17:22:55 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/27 10:45:18 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,9 +18,6 @@
 # endif
 
 # include <stdlib.h>
-# include <limits.h>
-# include <stdbool.h>
-# include <stdarg.h>
 # include <unistd.h>
 
 typedef struct s_node
@@ -109,16 +106,11 @@ void			ft_clear_operation(t_op_stack **op_stack);
 //utils functions
 char			**ft_split(char const *s);
 int				ft_atoi(const char *nptr);
-size_t			ft_strlcpy(char *dest, const char *src, size_t size);
 int				ft_strcmp(const char *s1, const char *s2);
 
 //utils parser
-int				ft_feed_stack(char *arg, t_stacks *stacks);
 int				ft_manage_splits(char *arg, t_stacks *stacks);
 int				ft_isdigit(char *arg, t_stacks *stacks);
-int				ft_manage_input(int argc, char *argv[]);
-
-size_t			ft_strlen(const char *str);
 
 //bonus disguintch
 int				ft_manage_operation(t_stacks *stacks);
@@ -129,6 +121,6 @@ int				ft_cheak_is_sorted(t_stacks *stacks);
 char			*ft_strjoin(char *s1, char *s2);
 int				ft_find(const char *s, const char c);
 char			*get_next_line(int fd);
-size_t			ft_strrlen(const char *s); // the name must change here 
+size_t			ft_strlen(const char *s);
 
 #endif
