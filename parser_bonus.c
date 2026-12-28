@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser_bonus.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 16:29:37 by saoubell          #+#    #+#             */
-/*   Updated: 2026/12/25 22:51:33 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:42:08 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,10 +19,7 @@ int	ft_feed_stack(char *arg, t_stacks *stacks)
 	int		i;
 	t_node	*node;
 
-	if (!arg || !stacks || !stacks->a)
-		return (0);
-	number = ft_atoi(arg);
-	if (number == 0 && ft_strcmp(arg, "0"))
+	if (!arg || !ft_atoi(arg, &number) ||!stacks || !stacks->a)
 		return (0);
 	i = 0;
 	tmp = stacks->a->node;
@@ -100,9 +97,9 @@ int	ft_manage_input(int argc, char *argv[])
 	}
 	apply_instructions(stacks);
 	if (!ft_cheak_is_sorted(stacks))
-		write(1, "KO\n", 3);
+		ft_dprintf(1, "KO\n");
 	else
-		write(1, "OK\n", 3);
+		ft_dprintf(1, "OK\n");
 	ft_clear_stacks(stacks);
 	return (1);
 }
@@ -113,7 +110,7 @@ int	main(int argc, char *argv[])
 		return (1);
 	if (ft_manage_input(argc, argv) == 0)
 	{
-		write(2, "Error\n", 6);
+		ft_dprintf(2, "Error\n");
 		return (1);
 	}
 	return (0);

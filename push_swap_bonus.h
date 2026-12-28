@@ -6,13 +6,14 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 12:33:37 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/27 10:45:18 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:48:17 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_BONUS_H
 # define PUSH_SWAP_BONUS_H
 
+# undef BUFFER_SIZE
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 1
 # endif
@@ -105,7 +106,7 @@ void			ft_clear_operation(t_op_stack **op_stack);
 
 //utils functions
 char			**ft_split(char const *s);
-int				ft_atoi(const char *nptr);
+int				ft_atoi(const char *nptr, int *number);
 int				ft_strcmp(const char *s1, const char *s2);
 
 //utils parser
@@ -122,5 +123,8 @@ char			*ft_strjoin(char *s1, char *s2);
 int				ft_find(const char *s, const char c);
 char			*get_next_line(int fd);
 size_t			ft_strlen(const char *s);
+
+//ft_dprintf
+int			ft_dprintf(int fd, const char *format, ...);
 
 #endif

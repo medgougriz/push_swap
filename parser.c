@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 16:29:37 by saoubell          #+#    #+#             */
-/*   Updated: 2026/12/25 21:31:33 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:23:03 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,10 +19,8 @@ int	ft_feed_stack(char *arg, t_stacks *stacks)
 	int		i;
 	t_node	*tmp;
 
-	if (!arg || !stacks || !stacks->a)
-		return (0);
-	number = ft_atoi(arg);
-	if (number == 0 && ft_strcmp(arg, "0"))
+	number = 0;
+	if (!arg || !ft_atoi(arg, &number) || !stacks || !stacks->a)
 		return (0);
 	tmp = stacks->a->node;
 	i = 0;

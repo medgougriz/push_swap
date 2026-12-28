@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 16:36:45 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/26 21:30:01 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:35:17 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ char	*ft_strnewline(const char *s)
 	if (!p)
 		return (NULL);
 	j = 0;
-	while (j <= i)
+	while (j < i)
 	{
 		p[j] = s[j];
 		j++;

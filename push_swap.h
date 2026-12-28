@@ -6,7 +6,7 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 20:58:51 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 17:18:36 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:29:37 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -112,7 +112,7 @@ void		ft_clear_stacks(t_stacks *stacks);
 
 //utils functions
 char		**ft_split(char const *s);
-int			ft_atoi(const char *nptr);
+int			ft_atoi(const char *nptr, int *number);
 size_t		ft_strlcpy(char *dest, const char *src, size_t size);
 int			ft_strcmp(const char *s1, const char *s2);
 

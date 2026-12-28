@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:17:13 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 21:29:36 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/28 21:33:40 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,14 +26,12 @@ static int	ft_sign(char nptr, size_t *i)
 	return (sign);
 }
 
-int	ft_atoi(const char *nptr)
+int	ft_atoi(const char *nptr, int *number)
 {
 	size_t	i;
 	int		sign;
 	long	result;
 
-	if (!nptr)
-		return (0);
 	i = 0;
 	result = 0;
 	while (nptr[i] == ' ' || (nptr[i] >= 9 && nptr[i] <= 13))
@@ -50,5 +48,6 @@ int	ft_atoi(const char *nptr)
 	}
 	if (nptr[i])
 		return (0);
-	return ((int)(result * sign));
+	*number = (int)(result * sign);
+	return (1);
 }

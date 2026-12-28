@@ -60,7 +60,8 @@ BONUS_RCS = ft_add_back.c \
         rev_rotate_bonus.c \
         rotate_bonus.c \
         swap_bonus.c \
-		ft_strlen.c 
+		ft_strlen.c \
+		ft_dprintf.c ft_putchar.c ft_putnbr.c ft_putnbr_base.c ft_putptr.c ft_putstr.c \
 
 OBJ = $(RCS:.c=.o)
 BONUS_OBJ = $(BONUS_RCS:.c=.o)
