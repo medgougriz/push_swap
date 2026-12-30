@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:20:09 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 21:31:10 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/30 11:49:23 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,6 +91,8 @@ char	**ft_split(const char *s)
 	if (!s)
 		return (NULL);
 	size = ft_count_size(s);
+	if (!size)
+		return NULL;
 	arr = malloc((size + 1) * sizeof(char *));
 	if (!arr)
 		return (NULL);
