@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:20:09 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/30 11:49:23 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/30 12:32:00 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -101,5 +101,3 @@ char	**ft_split(const char *s)
 		return (NULL);
 	return (arr);
 }
-
-// handle err here
