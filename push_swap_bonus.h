@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap_bonus.h                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 12:33:37 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/30 11:22:44 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 14:40:02 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define PUSH_SWAP_BONUS_H
 
 # undef BUFFER_SIZE
+
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 1
 # endif
@@ -99,7 +100,7 @@ void			ft_clear_stacks(t_stacks *stacks);
 //operations
 t_operation		*ft_creat_operation(t_op op);
 t_op_stack		*ft_create_op_stack(int size);
-void			ft_add_back_operation(t_op_stack *op_stack,
+int				ft_add_back_op(t_op_stack *op_stack,
 					t_operation *operation);
 t_operation		*ft_pop_op_front(t_op_stack *op_stack);
 void			ft_clear_operation(t_op_stack **op_stack);

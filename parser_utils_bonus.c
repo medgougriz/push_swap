@@ -6,7 +6,7 @@
 /*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 20:15:44 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/26 21:22:46 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/30 14:40:51 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,30 +56,29 @@ void	apply_instructions(t_stacks *stacks)
 int	ft_add_operation(t_stacks *stacks, char *operation)
 {
 	if (!ft_strcmp(operation, "sa\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_sa));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_sa)));
 	else if (!ft_strcmp(operation, "sb\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_sb));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_sb)));
 	else if (!ft_strcmp(operation, "ss\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_ss));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_ss)));
 	else if (!ft_strcmp(operation, "pa\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_pa));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_pa)));
 	else if (!ft_strcmp(operation, "pb\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_pb));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_pb)));
 	else if (!ft_strcmp(operation, "ra\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_ra));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_ra)));
 	else if (!ft_strcmp(operation, "rb\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rb));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_rb)));
 	else if (!ft_strcmp(operation, "rr\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rr));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_rr)));
 	else if (!ft_strcmp(operation, "rra\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rra));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_rra)));
 	else if (!ft_strcmp(operation, "rrb\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rrb));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_rrb)));
 	else if (!ft_strcmp(operation, "rrr\n"))
-		ft_add_back_operation(stacks->op_stack, ft_creat_operation(op_rrr));
+		return (ft_add_back_op(stacks->op_stack, ft_creat_operation(op_rrr)));
 	else
 		return (0);
-	return (1);
 }
 
 int	ft_manage_operation(t_stacks *stacks)
