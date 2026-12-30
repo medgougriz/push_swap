@@ -6,7 +6,7 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 12:33:37 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/28 21:48:17 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 11:22:44 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -125,6 +125,6 @@ char			*get_next_line(int fd);
 size_t			ft_strlen(const char *s);
 
 //ft_dprintf
-int			ft_dprintf(int fd, const char *format, ...);
+int				ft_dprintf(int fd, const char *format, ...);
 
 #endif
