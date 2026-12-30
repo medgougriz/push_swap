@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 16:29:37 by saoubell          #+#    #+#             */
-/*   Updated: 2026/12/30 12:46:12 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 12:58:24 by saoubell         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ int	ft_manage_splits(char *arg, t_stacks *stacks)
 	if (!arg || !stacks)
 		return (0);
 	args = ft_split(arg);
-	if (!args)
+	if (!args || !*args)
 		return (0);
 	i = 0;
 	while (args[i])
