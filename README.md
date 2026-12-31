@@ -98,7 +98,7 @@ Except for the O(log n) algorithm, the benchmark results are not 100% accurate a
 A `double` is a C type for numbers with a decimal part. The disorder is between 0 and 1, so it needs one. With integers, `3 / 10` gives `0`. With a `double`, it gives `0.3`:
 
 ```c
-disorder = (double)mistakes / total_pairs;
+disorder = (double)mistakes / (double)total_pairs;
 ```
 
 ### enum
@@ -216,8 +216,8 @@ ARG="4 67 3 87 23"; ./push_swap $ARG | ./checker $ARG
 
 | Login | Contributions |
 |-------|---------------|
-| mgougriz | Doubly circular linked list and data structure initialization; `ft_dprintf` (adapted from `ft_printf` to write to a chosen file descriptor); disorder ; benchmark mode (`--bench`: disorder display, strategy name, and operation counts); utility functions (`ft_atoi`, `ft_split`, `ft_strlen`, `ft_strcmp`, `ft_strlcpy`); **bonus (`checker`):** `get_next_line` (reused to read from `stdin`) and stack/operation-list management (create, add, pop, clear) ; README.md|
-| saoubell | Argument parsing and validation (numbers, duplicates, flags); strategy; stack operations (`sa` to `rrr`); small sorts (3 to 5 elements) and `ranking`; **bonus (`checker`):** `main`, input handling and validation (`ft_manage_input`, `ft_manage_digit`, `ft_manage_splits`, `ft_feed_stack`, `ft_isdigit`), silent stack operations (`pa` to `ss`), operation reading/dispatch, and sorted verification (`ft_cheak_is_sorted`); Makefile |
+| mgougriz | Doubly circular linked list and data structure initialization; `ft_dprintf` (adapted from `ft_printf` to write to a chosen file descriptor); disorder ; benchmark mode (`--bench`: disorder display, strategy name, and operation counts); utility functions (`ft_atoi`, `ft_split`, `ft_strlen`, `ft_strcmp`, `ft_strlcpy`); **bonus (`checker`):** `get_next_line` (reused to read from `stdin`) and stack/operation-list management (create, add, pop, clear) ; README.md Makefile |
+| saoubell | Argument parsing and validation (numbers, duplicates, flags); strategy; stack operations (`sa` to `rrr`); small sorts (3 to 5 elements) and `ranking`; **bonus (`checker`):** `main`, input handling and validation (`ft_manage_input`, `ft_manage_digit`, `ft_manage_splits`, `ft_feed_stack`, `ft_isdigit`), silent stack operations (`pa` to `ss`), operation reading/dispatch, and sorted verification (`ft_cheak_is_sorted`) |
 
 **Done together:** the `push_swap.h` and `push_swap_bonus.h` header files, and the simple (selection sort), medium (chunk-based), complex (radix sort) and adaptive strategies.
 
