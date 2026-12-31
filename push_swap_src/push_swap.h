@@ -6,18 +6,18 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 20:58:51 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/28 21:29:37 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 23:14:59 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-# include <stdlib.h>
-# include <limits.h>
+// # include <stdlib.h>
+// # include <limits.h>
 # include <stdbool.h>
-# include <stdarg.h>
-# include <unistd.h>
+# include "ft_dprintf.h"
+# include "libft.h"
 
 typedef struct s_node
 {
@@ -111,23 +111,14 @@ void		ft_clear_stack(t_stack **stack);
 void		ft_clear_stacks(t_stacks *stacks);
 
 //utils functions
-char		**ft_split(char const *s);
-int			ft_atoi(const char *nptr, int *number);
-size_t		ft_strlcpy(char *dest, const char *src, size_t size);
-int			ft_strcmp(const char *s1, const char *s2);
+// char		**ft_split(char const *s);
+// int			ft_atoi(const char *nptr, int *number);
+// size_t		ft_strlcpy(char *dest, const char *src, size_t size);
+// int			ft_strcmp(const char *s1, const char *s2);
 
 //benchmark
 void		ft_benchmark(t_bench *bench);
 void		ft_printdisorder(double disorder);
-
-//dprintf // best to be in another header file
-int			ft_putchar(int fd, char c);
-int			ft_putstr(int fd, const char *s);
-size_t		ft_strlen(const char *str);
-int			ft_putnbr(int fd, int n);
-int			ft_putnbr_base(int fd, unsigned int nbr, const char *base);
-int			ft_putptr(int fd, unsigned long ptr, char *base);
-int			ft_dprintf(int fd, const char *format, ...);
 
 // ranking
 void		ranking(t_stacks *stacks);

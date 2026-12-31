@@ -1,27 +1,29 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_strlen.c                                        :+:      :+:    :+:   */
+/*   ft_putstr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 13:58:03 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/25 21:31:14 by saoubell         ###   ########.fr       */
+/*   Created: 2026/11/06 14:15:06 by mgougriz          #+#    #+#             */
+/*   Updated: 2026/12/30 21:15:49 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "ft_dprintf.h"
 
-size_t	ft_strlen(const char *str)
+int	ft_putstr(int fd, const char *s)
 {
-	size_t	i;
+	size_t	count;
 
-	if (!str)
-		return (-1);
-	i = 0;
-	while (str[i])
+	if (!s)
+		return (ft_putstr(fd, "(null)"));
+	count = 0;
+	while (s[count])
 	{
-		i++;
+		if (ft_putchar(fd, s[count]) == (-1))
+			return (-1);
+		count++;
 	}
-	return (i);
+	return (count);
 }

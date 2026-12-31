@@ -6,11 +6,11 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:17:13 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/30 10:55:09 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 21:04:59 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "libft.h"
 
 static int	ft_sign(char nptr, size_t *i)
 {

@@ -6,11 +6,11 @@
 /*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 10:20:09 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/30 12:38:38 by mgougriz         ###   ########.fr       */
+/*   Updated: 2026/12/30 21:05:07 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "libft.h"
 
 static size_t	ft_count_size(const char *s)
 {

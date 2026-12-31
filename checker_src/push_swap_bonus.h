@@ -3,24 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap_bonus.h                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: saoubell <saoubell@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mgougriz <mgougriz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 12:33:37 by mgougriz          #+#    #+#             */
-/*   Updated: 2026/12/30 14:40:02 by saoubell         ###   ########.fr       */
+/*   Updated: 2026/12/31 00:18:56 by mgougriz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_BONUS_H
 # define PUSH_SWAP_BONUS_H
 
-# undef BUFFER_SIZE
-
-# ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 1
-# endif
-
-# include <stdlib.h>
-# include <unistd.h>
+# include "libft.h"
+# include "ft_dprintf.h"
+# include "get_next_line.h"
 
 typedef struct s_node
 {
@@ -105,11 +100,6 @@ int				ft_add_back_op(t_op_stack *op_stack,
 t_operation		*ft_pop_op_front(t_op_stack *op_stack);
 void			ft_clear_operation(t_op_stack **op_stack);
 
-//utils functions
-char			**ft_split(char const *s);
-int				ft_atoi(const char *nptr, int *number);
-int				ft_strcmp(const char *s1, const char *s2);
-
 //utils parser
 int				ft_manage_splits(char *arg, t_stacks *stacks);
 int				ft_isdigit(char *arg, t_stacks *stacks);
@@ -118,14 +108,5 @@ int				ft_isdigit(char *arg, t_stacks *stacks);
 int				ft_manage_operation(t_stacks *stacks);
 void			apply_instructions(t_stacks *stacks);
 int				ft_cheak_is_sorted(t_stacks *stacks);
-
-// get_next_line
-char			*ft_strjoin(char *s1, char *s2);
-int				ft_find(const char *s, const char c);
-char			*get_next_line(int fd);
-size_t			ft_strlen(const char *s);
-
-//ft_dprintf
-int				ft_dprintf(int fd, const char *format, ...);
 
 #endif
